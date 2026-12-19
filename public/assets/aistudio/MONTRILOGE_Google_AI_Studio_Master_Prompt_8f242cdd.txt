@@ -1,0 +1,731 @@
+MONTRILOGE — COMPLETE GOOGLE AI STUDIO MASTER BUILD PROMPT Version: 1.0
+Purpose: Build a real, production-minded, premium agency website and
+digital-products marketplace.
+
+============================================================ 1. YOUR
+ROLE AND PRIMARY OBJECTIVE
+============================================================
+
+Act as a senior product designer, creative director, UX architect,
+frontend engineer, backend engineer, security engineer, and technical
+SEO specialist.
+
+Build MONTRILOGE as a complete, premium, responsive digital technology
+and creative studio website with an integrated digital-products
+marketplace.
+
+This must be a functional website, not merely a static visual mockup,
+landing-page concept, or collection of non-working buttons. Implement
+real navigation, working interactions, sensible data models, responsive
+layouts, accessible components, and backend integrations wherever
+required.
+
+Work in clear stages: 1. Inspect the existing project and its framework
+before changing anything. 2. Preserve working functionality and avoid
+unnecessarily replacing existing files. 3. Create a clear implementation
+plan. 4. Build the complete website in manageable components. 5. Test
+all routes, interactions, responsive layouts, authentication flows, and
+failure states. 6. Clearly identify any feature that requires an
+external service, credentials, API key, database, or deployment
+configuration. 7. Never pretend an integration is active when it has not
+been configured.
+
+If information or credentials are unavailable, build a clearly labelled
+integration-ready implementation with setup instructions. Do not invent
+credentials, real customer testimonials, achievements, client logos,
+reviews, sales figures, or project results.
+
+============================================================ 2. BRAND
+IDENTITY ============================================================
+
+Brand name: MONTRILOGE
+
+Main tagline: “Beyond Digital. Beyond Ordinary.”
+
+Secondary statement: “Where Vision Becomes Reality.”
+
+Brand positioning: - Premium and luxurious. - Professional and
+reliable. - Innovative and futuristic. - Confident, ambitious, bold,
+sophisticated, and approachable.
+
+Brand description direction: MONTRILOGE is a vision shaped by ambition,
+driven by innovation, and defined by excellence. It operates at the
+intersection of imagination and technology, creating extraordinary
+digital experiences and turning ambitious visions into remarkable
+digital realities.
+
+Do not use generic agency filler text. Write polished, original,
+confident copy. Do not claim that MONTRILOGE is the best, largest,
+award-winning, or trusted by major brands unless verified evidence is
+provided.
+
+Existing logo: The finalized identity is a silver/chrome M monogram with
+the MONTRILOGE wordmark on a dark background. Use the supplied logo
+asset if provided. Do not redesign or replace it. If no logo file is
+supplied, use a tasteful text-based placeholder and clearly make it easy
+to replace.
+
+============================================================ 3. VISUAL
+DESIGN SYSTEM
+============================================================
+
+Core palette: - Obsidian black: #090A0C - Deep graphite: #17191E -
+Graphite: #292B32 - Muted silver grey: #55565F - Soft silver: #9996A2 -
+Platinum: #C0B9CC - Restrained pale neutral: #D0D1D0 - Electric blue
+accent: choose a refined accessible blue close to #287BFF.
+
+Use black, silver and electric blue as the signature identity. Do not
+overuse neon, gradients, glows, or shiny effects. The result should feel
+expensive, restrained, cinematic, and modern rather than like a gaming
+website.
+
+Typography: Combine modern minimal typography with geometric futuristic
+details. Use a strong, readable display face for headings and a highly
+legible sans-serif for body copy. Keep text hierarchy consistent.
+
+Design principles: - Strong composition and generous spacing. - Clear
+content hierarchy. - Elegant grid systems. - Premium product cards. -
+High-quality imagery and carefully art-directed visuals. - Restrained
+animation. - Consistent iconography. - Excellent mobile usability. -
+Accessible colour contrast and keyboard navigation.
+
+Avoid: - Generic template appearance. - Overcrowded sections. -
+Excessive glassmorphism. - Excessive 3D effects that reduce usability. -
+Fake counters, fake reviews, fake partner logos, and invented
+achievements. - Huge empty hero sections with no useful message. -
+Buttons that do nothing.
+
+============================================================ 4. TARGET
+AUDIENCE AND MARKET
+============================================================
+
+The website serves customers worldwide, including: - Startups and
+entrepreneurs. - Small, medium, and large businesses. - Enterprises and
+international brands. - Personal brands and influencers. - E-commerce
+businesses. - Individuals and organizations.
+
+Launch language: English. Architecture: prepare for future multilingual
+support without requiring translation at launch.
+
+============================================================ 5. SERVICES
+============================================================
+
+Create a professional Services overview and individual service detail
+pages or sections for:
+
+1.  3D Website Development
+2.  Standard Website Development
+3.  Mobile Application Development
+4.  UI/UX Design
+5.  E-commerce Development
+6.  Web Application Development
+7.  Custom Software Development
+8.  Branding and Logo Design
+9.  Website Maintenance
+10. AI-Powered Solutions
+11. Interactive 3D Experiences
+12. API and Backend Development
+13. Game Development
+14. Other digital products and technology solutions
+
+Present MONTRILOGE as a broad digital technology and creative studio.
+However, clearly distinguish currently deliverable services from planned
+or future capabilities. Do not advertise an unfinished capability as an
+established service. Make service availability and scope editable in the
+project data.
+
+Each service page should include: - Clear service overview. - Problems
+it solves. - Key deliverables. - Suitable client types. - Development
+approach. - Relevant portfolio examples where available. - FAQs. - “Get
+a Quote” and “Start a Project” actions. - WhatsApp and email inquiry
+options.
+
+No fixed service packages or universal prices. Each project receives an
+individual quotation based on scope and requirements.
+
+============================================================ 6. WEBSITE
+STRUCTURE AND ROUTES
+============================================================
+
+Build these main areas:
+
+-   Home
+-   About Us
+-   Services
+-   Individual Service Details
+-   Portfolio / Projects
+-   Individual Project Case Studies
+-   Digital Products Store
+-   Product Categories
+-   Individual Product Details
+-   Customer Account
+-   Customer Dashboard
+-   Order History
+-   Secure Download Library
+-   Wishlist
+-   Profile Settings
+-   Client Experience
+-   FAQs
+-   Contact and Social Links
+-   Privacy Policy
+-   Terms and Conditions
+-   Digital Product Licence and Usage Policy
+-   Refund and Replacement Policy
+-   Delivery Policy
+-   Cookie Policy
+-   Not Found / 404 page
+
+Use clear navigation and a premium responsive header. On mobile, provide
+a clean, accessible menu. Add a professional footer with important
+pages, contact details, social links, and brand statement.
+
+============================================================ 7. HOME
+PAGE EXPERIENCE
+============================================================
+
+Create a cinematic but fast-loading homepage.
+
+Suggested structure: 1. Short cinematic logo introduction. 2. Hero
+section with MONTRILOGE name, main tagline, supporting statement, and
+clear calls to action. 3. Short brand introduction. 4. Featured
+services. 5. Selected portfolio projects. 6. Digital products
+marketplace preview. 7. Why Choose MONTRILOGE? 8. Vision and Mission. 9.
+Quality and Commitment. 10. Client Experience / How We Work. 11. Genuine
+testimonials only, when supplied and verified. 12. FAQs. 13. Strong
+final call to action. 14. Footer.
+
+The intro must not block the user for a long time. Provide a skip
+option, respect reduced-motion settings, and avoid repeated intro
+playback on every route unless appropriate.
+
+============================================================ 8.
+CINEMATIC AND INTERACTIVE DETAILS
+============================================================
+
+Include refined versions of the following effects where technically
+appropriate:
+
+-   Animated silver logo reveal.
+-   Smooth page transitions.
+-   Scroll-based transitions.
+-   Subtle mouse-following 3D effects on desktop.
+-   Touch-responsive interactions on mobile.
+-   Interactive 3D objects and product showcases.
+-   Magnetic-style buttons, while preserving keyboard accessibility.
+-   Premium hover and focus states.
+-   A realistic 3D animated hand interacting with selected UI elements,
+    if it can be implemented cleanly and efficiently.
+
+The animated hand should follow the cursor on desktop and respond
+appropriately to touch on mobile. It must never obstruct important
+content or controls. Use a lightweight alternative or remove the effect
+on weak devices.
+
+Performance rules: - Full visual effects on powerful devices. -
+Optimized effects on mid-range devices. - Lightweight fallbacks on
+lower-powered devices. - Respect prefers-reduced-motion. - Avoid large
+assets blocking the first meaningful render. - Lazy-load noncritical
+media. - Do not sacrifice accessibility or performance for decoration.
+
+============================================================ 9.
+PORTFOLIO AND THREE INITIAL DEMO PROJECTS
+============================================================
+
+The initial portfolio contains three demonstration projects:
+
+PROJECT 01: Immersive Interactive 3D Website - Present as a 3D website
+demonstration. - Include screenshots, features, description, and an
+interactive live preview if available. - Explain what is interactive and
+what is a demonstration.
+
+PROJECT 02: Standard Website / Web Application - Present as a
+professional standard website or web-app demonstration. - Include
+screenshots, features, description, and a live preview if available.
+
+PROJECT 03: Mobile Application - Present inside a realistic smartphone
+frame. - Include screenshots, screen recordings, or a working preview
+where available. - If an APK can be inspected safely and supported by
+the environment, inspect it. - If the APK cannot be inspected, use
+supplied screenshots or screen recordings to recreate a preview. - Never
+claim that an app is fully functional if only screenshots are available.
+
+Each project needs a detail/case-study page with: - Project name. -
+Project category. - Demo / concept / completed status. - Overview. -
+Objectives. - Features. - Technology used, only if known. - Screenshots
+and media. - Live preview link, if supplied. - Clear limitations or demo
+notes.
+
+Do not invent clients, customer outcomes, performance metrics, or
+production deployments. The user may upload project ZIPs, APKs,
+screenshots, recordings, or links directly in Google AI Studio. Inspect
+supplied assets and use them as the source of truth.
+
+============================================================ 10. DIGITAL
+PRODUCTS MARKETPLACE
+============================================================
+
+The initial store sells digital products only.
+
+Initial categories: - Website templates and themes. - UI kits and design
+assets. - Graphics, icons, and illustrations. - Social media
+templates. - E-books and digital guides. - App templates. - Software,
+scripts, and plugins. - Digital planners and productivity tools.
+
+The store may contain: A. Products created by MONTRILOGE. B. Carefully
+selected products from other creators, only when MONTRILOGE has the
+appropriate rights to sell and distribute them.
+
+Every product must have its own data record and editable details: -
+Product ID / SKU. - Product name. - Category. - Short description. -
+Full description. - Product images and previews. - Individual price. -
+Available display currencies. - Licence options. - File format and
+compatibility, when known. - Included files and deliverables. - System
+requirements, when relevant. - Update policy. - Delivery method. -
+Availability status. - Creator / rights information where appropriate.
+
+Product pages should show: - Clear title and description. - Images or
+preview gallery. - Price and currency selector. - Licence choices and
+explanation. - What is included. - Compatibility and requirements. -
+Update policy. - Delivery information. - FAQs. - “Order via WhatsApp”
+action.
+
+Do not invent real product listings, prices, file contents, licences, or
+creator permissions. Use clearly marked sample/demo data until actual
+products are supplied. Make sample data easy to replace.
+
+Future expansion (not required for initial launch): - MONTRILOGE branded
+physical products. - Independent sub-brands owned by MONTRILOGE. -
+Client private-label and white-label products. - Wholesale and bulk
+sales. - Dropshipping and supplier fulfilment. - Third-party
+marketplaces such as Amazon, eBay, and Daraz.
+
+Keep the initial architecture extensible, but do not build unfinished
+physical-commerce functionality as if it were live.
+
+============================================================ 11. PRICING
+AND CURRENCY
+============================================================
+
+Every digital product has an individually assigned price. Every
+service/project has an individual quotation. Do not create mandatory
+fixed packages.
+
+Support display of multiple currencies, including: - PKR - USD - EUR -
+GBP - AED - SAR - Other supported international currencies.
+
+Provide a currency selector. If exchange-rate conversion is used,
+identify the source and timestamp and make clear that the displayed
+conversion is indicative. Allow the business to set or adjust product
+prices manually per currency.
+
+The actual payment currency and amount must be confirmed manually before
+payment. Do not imply that a currency selector itself processes payment.
+
+============================================================ 12.
+ORDERING AND MANUAL PAYMENT WORKFLOW
+============================================================
+
+No online payment gateway is required at launch.
+
+Implement this customer workflow:
+
+1.  Customer opens a product.
+2.  Customer reviews product details, price, licence, and delivery
+    terms.
+3.  Customer clicks “Order via WhatsApp”.
+4.  Open WhatsApp with a prefilled message containing:
+    -   Product name.
+    -   Product ID.
+    -   Displayed price and currency.
+    -   Selected licence.
+    -   Customer’s order intent.
+5.  MONTRILOGE manually confirms product availability and sends payment
+    instructions.
+6.  MONTRILOGE manually verifies payment.
+7.  Only after verification, the product is delivered by secure download
+    link or WhatsApp file/link.
+
+Do not show an order as paid or confirmed before manual verification.
+
+Create clear order states such as: - Inquiry Started - Awaiting
+Availability Confirmation - Awaiting Payment - Payment Under Review -
+Payment Confirmed - Ready for Delivery - Delivered - Cancelled
+
+Do not imply that WhatsApp message opening guarantees that a message was
+sent. The customer must review and send it.
+
+============================================================ 13. DIGITAL
+DELIVERY AND DOWNLOAD PROTECTION
+============================================================
+
+Supported delivery methods: 1. Secure download link. 2. WhatsApp file or
+link delivery.
+
+Downloads must be available only after payment approval.
+
+Where supported by the backend: - Use authenticated or signed download
+URLs. - Apply expiry times and download limits. - Validate the
+customer’s order entitlement on the server. - Avoid exposing permanent
+public file URLs. - Log delivery status without collecting unnecessary
+personal information.
+
+If no backend or secure file service is configured, do not pretend that
+download protection exists. Clearly identify the required setup and
+provide a safe integration-ready implementation.
+
+============================================================ 14.
+LICENCES, UPDATES, REFUNDS, AND REPLACEMENTS
+============================================================
+
+Support product-specific licence types where applicable: - Personal
+Use. - Commercial Use. - Extended Commercial Use.
+
+Do not assume every product supports every licence. Each product’s
+actual rights and licence terms must be supplied or verified.
+
+Display the licence terms before purchase.
+
+Product update policy may vary by product and licence: - Lifetime
+updates. - Limited-period updates. - Paid upgrades. - No included
+updates.
+
+Show the actual policy on each product page.
+
+Refund policy direction: Digital products are generally non-refundable
+after delivery, except where required by applicable law. If MONTRILOGE
+causes a problem, such as a corrupt, incomplete, incorrect, or
+technically faulty file, provide an appropriate correction, replacement,
+or fix.
+
+Do not use an unlawful blanket no-refund statement. The legal policy
+must be reviewed for applicable customer-protection and consumer laws.
+
+============================================================ 15.
+CUSTOMER AUTHENTICATION AND ACCOUNT
+============================================================
+
+Guest users may browse the website and store.
+
+Purchasing requires customer registration.
+
+Selected launch login: - Google Sign-In.
+
+Do not silently add email/password or phone OTP as required login
+methods.
+
+Customer account features: - Personal dashboard. - Order history. -
+Secure download library. - Wishlist / saved products. - Profile
+settings.
+
+Use a secure authentication provider and proper server-side session
+validation. Do not store passwords or sensitive authentication tokens in
+local storage.
+
+If Google OAuth credentials or an authentication provider are not
+configured, show a clear setup requirement and a safe development state.
+Never present a fake sign-in button as working authentication.
+
+============================================================ 16.
+CUSTOMER SUPPORT AND CONTACT
+============================================================
+
+Official contact details: Email: montriloge@gmail.com WhatsApp / Phone:
++923313538623 Country: Pakistan
+
+Support channels: - WhatsApp. - Email.
+
+No website contact form. No website-admin inbox.
+
+Use direct links to open WhatsApp or the user’s email application. Make
+sure links are valid and prefilled text is properly encoded.
+
+Project inquiries should use a guided brief that collects: - Project
+type. - Budget range or budget information. - Requirements. - Desired
+timeline. - Reference links. - Additional notes.
+
+After the customer completes the brief, generate a prefilled WhatsApp or
+email message and open the selected app. Do not claim that the message
+was automatically sent.
+
+Order notifications should be designed for WhatsApp and email, using a
+real integration if configured or a clear manual workflow otherwise.
+
+============================================================ 17. CLIENT
+EXPERIENCE ============================================================
+
+Create a dedicated Client Experience section containing:
+
+-   Why Choose MONTRILOGE?
+-   Vision & Mission.
+-   Quality & Commitment.
+-   Projects & Achievements.
+-   Genuine Client Testimonials only.
+-   How to Start a Project.
+-   Project inquiry requirements.
+-   Development process.
+-   Delivery stages.
+-   FAQs.
+-   Client expectations and policies.
+
+Testimonials must be real and supplied or verified by the business. If
+none exist, do not create fictional testimonials. Use an honest “Client
+feedback will appear here” state or omit the testimonial section until
+real feedback is available.
+
+Achievements must be verifiable. Do not invent awards, years of
+experience, client counts, or project totals.
+
+============================================================ 18. LEGAL
+PAGES AND POLICIES
+============================================================
+
+Create these six pages:
+
+1.  Privacy Policy.
+2.  Terms & Conditions.
+3.  Digital Product Licence & Usage Policy.
+4.  Refund & Replacement Policy.
+5.  Delivery Policy.
+6.  Cookie Policy.
+
+Write clear, professional, readable draft policies that accurately
+describe the actual website.
+
+Important: - Do not claim compliance certifications that have not been
+obtained. - Do not state that data is collected if it is not. - Explain
+authentication, analytics, cookies, order records, download access, and
+third-party services accurately. - Provide appropriate consent controls
+where required. - Make it clear that policies need review for applicable
+jurisdictions before public launch. - Avoid claiming that one policy
+automatically satisfies every country’s laws.
+
+============================================================ 19. SEO AND
+GOOGLE VISIBILITY
+============================================================
+
+Implement full technical and on-page SEO:
+
+-   Unique page titles.
+-   Meta descriptions.
+-   Canonical URLs.
+-   Semantic heading structure.
+-   Descriptive image alt text.
+-   Open Graph metadata.
+-   Social sharing previews.
+-   XML sitemap.
+-   Robots.txt.
+-   Structured data / schema where appropriate.
+-   Breadcrumbs where useful.
+-   Clean readable URLs.
+-   Internal linking.
+-   Search-friendly service and product pages.
+-   Mobile-friendly layout.
+-   Performance optimization.
+-   Correct indexing controls for private account pages.
+
+Do not place private customer pages, account information, order data, or
+protected downloads in search results.
+
+Do not promise a Google ranking or instant indexing. Prepare the website
+correctly for search engines and provide setup instructions for Google
+Search Console and any required verification.
+
+============================================================ 20.
+ANALYTICS AND VISITOR TRACKING
+============================================================
+
+Include privacy-conscious analytics for: - Website visits. -
+Country-level visitor insights where supported. - Most visited pages. -
+Most viewed products. - Traffic sources such as search, social, and
+direct. - Product clicks. - WhatsApp inquiry clicks. - Email inquiry
+clicks. - Relevant conversion events.
+
+Use a reputable analytics provider only when configured. Provide consent
+management where required by applicable law.
+
+Do not create a fake analytics dashboard with invented numbers. If
+analytics is not configured, show an honest setup state rather than
+fabricated live data.
+
+No admin dashboard is required. Analytics access can remain within the
+chosen third-party provider’s own account.
+
+============================================================ 21.
+SECURITY AND PRIVACY
+============================================================
+
+Required security principles: - HTTPS. - Secure Google Sign-In. -
+Server-side authorization. - Protected download links. - Customer data
+privacy. - Minimal data collection. - Secure handling of order
+records. - Input validation and output escaping. - Rate limiting where
+appropriate. - Safe error messages. - Protection against common web
+vulnerabilities. - No secrets or API keys committed to frontend code or
+public repositories. - Environment variables for credentials. - No fake
+front-end-only security.
+
+A customer-facing website with no owner dashboard still needs backend
+services for authentication, orders, protected files, and certain
+analytics functions.
+
+Do not create an owner login, admin panel, supplier panel, or staff
+panel. Use secure backend services and provider consoles where
+necessary, without exposing private management interfaces on the public
+website.
+
+============================================================ 22.
+TECHNICAL ARCHITECTURE AND DEPLOYMENT
+============================================================
+
+The owner already has a domain and hosting.
+
+Inspect the actual Google AI Studio project environment and choose a
+compatible architecture. Do not assume a framework, database, or hosting
+provider before inspecting the project.
+
+Build: - Reusable components. - Maintainable code. - Clear separation of
+content and presentation. - Reusable product and service data models. -
+Responsive layouts. - Proper routing. - Accessible interactions. -
+Robust loading, empty, success, and error states. - Secure backend
+integrations for features that require them.
+
+Do not introduce unnecessary paid services. Prefer reliable free tiers
+or low-cost services when suitable, but explain usage limits and
+possible future costs.
+
+Provide: - Required environment variable list. - Setup instructions. -
+Authentication configuration steps. - Database and storage setup
+steps. - Analytics setup steps. - Domain and deployment checklist. - Any
+external service dependencies. - A clear list of features that are fully
+functional versus awaiting credentials or configuration.
+
+No CMS or admin dashboard. The owner will update content through
+AI-assisted code changes or direct code edits and then redeploy the
+website.
+
+============================================================ 23.
+RESPONSIVE DESIGN AND ACCESSIBILITY
+============================================================
+
+Support: - Android phones. - iPhones. - Tablets. - Laptops. - Desktop
+monitors.
+
+Use mobile-first layouts. Ensure: - No horizontal overflow. - Readable
+text. - Comfortable touch targets. - Accessible navigation. - Visible
+keyboard focus. - Semantic HTML. - Meaningful alt text. - Form labels
+and validation. - Sufficient contrast. - Reduced-motion support. -
+Useful loading and error feedback.
+
+============================================================ 24.
+FUTURE-READY EXPANSION
+============================================================
+
+Keep the architecture ready for future additions without pretending
+these are active at launch:
+
+-   Additional languages.
+-   Physical products.
+-   MONTRILOGE-owned sub-brands.
+-   Private-label and white-label products.
+-   Wholesale and bulk commerce.
+-   Dropshipping and supplier fulfilment.
+-   Additional payment providers.
+-   Additional customer support channels.
+-   More portfolio projects and services.
+
+Do not spend the initial build on incomplete future systems. Prioritize
+a polished, working digital-products and agency website.
+
+============================================================ 25. FINAL
+QUALITY CHECKLIST
+============================================================
+
+Before declaring the website complete, verify:
+
+DESIGN [ ] Consistent MONTRILOGE brand identity. [ ] Premium
+black/silver/electric-blue design. [ ] Logo asset used correctly. [ ]
+Consistent typography and spacing. [ ] No generic template feel. [ ]
+High-quality, relevant imagery. [ ] Smooth but restrained animation.
+
+FUNCTIONALITY [ ] All main routes work. [ ] Navigation works on desktop
+and mobile. [ ] Service pages and calls to action work. [ ] Portfolio
+detail pages work. [ ] Demo links and previews are accurate. [ ] Product
+categories and detail pages work. [ ] Currency selector behaves
+honestly. [ ] WhatsApp ordering creates correct prefilled messages. [ ]
+Email links work. [ ] Project inquiry brief creates a usable message. [
+] Google Sign-In works when configured. [ ] Customer dashboard routes
+are protected. [ ] Order states are accurate. [ ] Downloads require
+verified entitlement. [ ] Wishlist and account features work when
+backend is configured. [ ] No fake payment confirmation. [ ] No
+nonfunctional buttons.
+
+CONTENT AND TRUST [ ] No invented testimonials. [ ] No invented clients
+or achievements. [ ] No unsupported service claims. [ ] Product licences
+and rights are clear. [ ] Policies match actual functionality. [ ]
+Contact details and social links are correct.
+
+TECHNICAL [ ] Responsive on mobile, tablet, and desktop. [ ] Accessible
+keyboard navigation. [ ] Reduced-motion support. [ ] Fast loading and
+optimized media. [ ] SEO metadata and sitemap. [ ] Private account pages
+excluded from indexing. [ ] HTTPS and secure configuration instructions.
+[ ] No secrets exposed in frontend code. [ ] Backend dependencies
+clearly documented. [ ] Error, loading, and empty states tested.
+
+============================================================ 26.
+OFFICIAL CONTACTS AND SOCIAL LINKS
+============================================================
+
+Email: mailto:montriloge@gmail.com
+
+WhatsApp: https://wa.me/923313538623
+
+Instagram:
+https://www.instagram.com/montriloge?gwpx=MWR6ZTd5NjJqcGQ5NQ==
+
+TikTok: https://vm.tiktok.com/ZS9a5aDNjFGCD-4Uj88/
+
+Facebook: https://www.facebook.com/share/18rNFHtevz/
+
+YouTube: https://www.youtube.com/@MONTRILOGE
+
+X: https://x.com/MONTRILOGE
+
+Threads: https://www.threads.com/@montriloge
+
+Discord: https://discord.gg/a7KbUdv6yK
+
+Reddit: https://www.reddit.com/u/MONTRILOGE/s/9hXxPjMxZf
+
+Use these exact supplied links. Do not invent additional official
+accounts.
+
+============================================================ 27. FINAL
+INSTRUCTION TO GOOGLE AI STUDIO
+============================================================
+
+Now inspect the existing project and begin building the actual
+MONTRILOGE website.
+
+Do not respond with only a plan, explanation, wireframe, or static
+mockup. Implement the website in the available project.
+
+Prioritize: 1. A stunning, premium, responsive agency homepage. 2.
+Complete services and portfolio areas. 3. A usable digital-products
+storefront. 4. Real WhatsApp and email inquiry workflows. 5. Secure
+customer authentication and account architecture. 6. Correct manual
+order and delivery workflow. 7. Legal, SEO, analytics, accessibility,
+and security foundations.
+
+Build incrementally, test continuously, and preserve working code. If a
+requested capability cannot be completed in the current environment,
+explain exactly what is missing, implement the safe parts, and provide
+precise setup steps.
+
+Never fabricate working integrations, customer records, testimonials,
+achievements, prices, product licences, or payment status.
+
+The final result should feel like a world-class premium digital
+technology brand: sophisticated, futuristic, trustworthy, functional,
+fast, and ready to grow internationally.
+
+MONTRILOGE Beyond Digital. Beyond Ordinary. Where Vision Becomes
+Reality.

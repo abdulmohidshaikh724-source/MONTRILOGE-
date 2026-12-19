@@ -1,0 +1,135 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private customer profile stored strictly under the authenticated owner's document.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "photoURL": { "type": "string", "maxLength": 500 },
+        "company": { "type": "string", "maxLength": 120 },
+        "country": { "type": "string", "maxLength": 80 },
+        "preferredCurrency": {
+          "type": "string",
+          "enum": ["USD", "PKR", "EUR", "GBP", "AED", "SAR", "CAD", "AUD"]
+        },
+        "whatsappNumber": { "type": "string", "maxLength": 30 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "email", "preferredCurrency", "createdAt", "updatedAt"]
+    },
+    "WishlistItem": {
+      "title": "WishlistItem",
+      "description": "Saved digital product entry owned by a specific authenticated customer.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "productId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "productSku": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "productName": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "category": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "addedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "productId", "productSku", "productName", "category", "addedAt"]
+    },
+    "CustomerOrder": {
+      "title": "CustomerOrder",
+      "description": "Manual WhatsApp order inquiry and verification record owned by a customer. Payment confirmation and delivery states are system/operator-only.",
+      "type": "object",
+      "properties": {
+        "orderId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "productId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "productSku": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "productName": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "licenceType": {
+          "type": "string",
+          "enum": ["Personal Use", "Commercial Use", "Extended Commercial Use"]
+        },
+        "displayedPrice": { "type": "number" },
+        "displayedCurrency": {
+          "type": "string",
+          "enum": ["USD", "PKR", "EUR", "GBP", "AED", "SAR", "CAD", "AUD"]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "Inquiry Started",
+            "Awaiting Availability Confirmation",
+            "Awaiting Payment",
+            "Payment Under Review",
+            "Payment Confirmed",
+            "Ready for Delivery",
+            "Delivered",
+            "Cancelled"
+          ]
+        },
+        "deliveryMethod": {
+          "type": "string",
+          "enum": ["Secure Download Link", "WhatsApp File or Link"]
+        },
+        "notes": { "type": "string", "maxLength": 600 },
+        "exchangeRateNote": { "type": "string", "maxLength": 200 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "orderId",
+        "userId",
+        "productId",
+        "productSku",
+        "productName",
+        "licenceType",
+        "displayedPrice",
+        "displayedCurrency",
+        "status",
+        "deliveryMethod",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "DownloadEntitlement": {
+      "title": "DownloadEntitlement",
+      "description": "Read-only customer entitlement record representing verified access to a digital product. Clients cannot create or mutate entitlements.",
+      "type": "object",
+      "properties": {
+        "downloadId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "orderId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "productId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "productName": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "licenceType": { "type": "string", "maxLength": 64 },
+        "status": {
+          "type": "string",
+          "enum": ["Pending Storage Integration", "Ready", "Expired", "Revoked"]
+        },
+        "downloadCount": { "type": "number" },
+        "maxDownloads": { "type": "number" },
+        "expiresAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["downloadId", "userId", "orderId", "productId", "productName", "licenceType", "status", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private customer profile containing PII; restricted strictly to the owning verified user."
+    },
+    "/users/{userId}/wishlist/{productId}": {
+      "schema": { "$ref": "#/entities/WishlistItem" },
+      "description": "Saved digital product wishlist items scoped strictly to the owning user."
+    },
+    "/users/{userId}/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/CustomerOrder" },
+      "description": "Customer manual order inquiries; initial state is locked to 'Inquiry Started' on create."
+    },
+    "/users/{userId}/downloads/{downloadId}": {
+      "schema": { "$ref": "#/entities/DownloadEntitlement" },
+      "description": "Verified download entitlements; read-only for the owning customer, no client writes allowed."
+    }
+  }
+}

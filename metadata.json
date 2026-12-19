@@ -1,0 +1,6 @@
+{
+  "name": "MONTRILOGE",
+  "description": "Beyond Digital. Beyond Ordinary. Premium digital technology and creative studio with an integrated digital-products marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

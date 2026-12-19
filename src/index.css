@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #090A0C;
+  --color-graphite-deep: #17191E;
+  --color-graphite: #292B32;
+  --color-silver-muted: #55565F;
+  --color-silver-soft: #9996A2;
+  --color-platinum: #C0B9CC;
+  --color-neutral-pale: #D0D1D0;
+  --color-electric: #287BFF;
+  --color-electric-hover: #3B89FF;
+
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #090A0C;
+    color: #D0D1D0;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: #090A0C;
+    color: #D0D1D0;
+    letter-spacing: 0.005em;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #287BFF;
+    outline-offset: 2px;
+  }
+}
+
+.chrome-text {
+  background: linear-gradient(135deg, #F4F5F7 0%, #C0B9CC 45%, #8E919B 72%, #E6E7EB 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes introFade {
+  0% { opacity: 0; transform: scale(0.96); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes routeEnter {
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes marqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-intro-reveal {
+  animation: introFade 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-route-enter {
+  animation: routeEnter 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-marquee {
+  animation: marqueeScroll 36s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-intro-reveal,
+  .animate-route-enter,
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+.subtle-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(192, 185, 204, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(192, 185, 204, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.hairline {
+  border-color: rgba(192, 185, 204, 0.14);
+}
